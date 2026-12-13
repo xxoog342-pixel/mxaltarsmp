@@ -1,0 +1,24 @@
+weapon-true-damage: false
+
+legendaries:
+  destroy-blocks: true
+
+infection:
+  enabled: false
+
+sound-to-everyone: false
+
+pedestal-block: TEST_INSTANCE_BLOCK
+
+destroy:
+  sound-global: true
+  protect-from-other-damage: true
+  explosions-destroy-legendaries: false
+
+coppertrial:
+  helmet:
+    max-fragments: 5
+    chance: 0.25
+  leggings:
+    duration-minutes: 30
+    location-interval-seconds: 30

@@ -1,0 +1,27 @@
+vampire:
+  set: "<red>You feel the thirst for blood... You are now a vampire."
+  night_buff: "<red>You feel empowered by the night. You are now faster and stronger."
+  head_consume: "<red>You consumed a player head. Yum!"
+
+pale:
+  set: "<gray>You feel stiff... The pale rot has infected you."
+  rain_debuff: "<gray>You feel weakened by the rain..."
+  rotten_flesh: "<gold>The rotten flesh has fueled your body."
+  rotten_aura: "<gray>You feel a rotten aura surround you..."
+
+conversion:
+  to_vampire: "<red>You have been converted into a Vampire by {player}!"
+  to_pale: "<red>You have been converted into a Pale Rot by {player}!"
+  mutation: "<gray>A strange sensation overtakes you..."
+
+event:
+  blood_moon_rise: "<dark_red>The blood moon is rising..."
+  blood_moon_fade: "<dark_red>The blood moon fades..."
+  eternal_night_start: "<dark_purple>Eternal night has begun... the sun will not rise again"
+  eternal_night_end: "<gold>The eternal night has ended... dawn breaks once more"
+  pale_rot_revealed: "<yellow>The Pale Rot team has been revealed!"
+  vampire_revealed: "<red>The Vampire team has been revealed!"
+
+reveal:
+  team_revealed: "<white>{team} has been revealed!"
+  team_unrevealed: "<gray>{team} has been unrevealed."

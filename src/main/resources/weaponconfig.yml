@@ -1,0 +1,438 @@
+vulcan:
+  wrath:
+    cooldown-seconds: 45
+    damage: 30.0
+    radius: 4.0
+    fire-seconds: 10
+    block-damage: true
+    speed: 1.75
+  scatter:
+    center-damage: 26.0
+    side-damage: 20.0
+    arrow-speed: 2.5
+    spread-degrees: 4.0
+frost_scythe:
+  hold-seconds: 1.0
+  throw:
+    cooldown-seconds: 30
+    damage: 28.0
+    speed: 1.5
+  ice:
+    cooldown-seconds: 45
+    damage: 30.0
+    throw-speed: 2.0
+    freeze-seconds: 5
+    slow-seconds: 2
+illusion_wand:
+  hold-seconds: 3
+  hold-sound: entity.guardian.attack
+  disguise-seconds: 180
+  cobweb-seconds: 8
+  wither-skull-damage: 24.0
+  warden-boom-damage: 32.0
+  mobs:
+    PIG:
+      scale: 0.5
+    WOLF:
+      scale: 0.5
+    FOX:
+      scale: 0.5
+    CHICKEN:
+      scale: 0.5
+    SALMON:
+      scale: 0.5
+    COD:
+      scale: 0.5
+    SPIDER:
+      scale: 0.6
+      ability-cooldown: 8
+    CAVE_SPIDER:
+      scale: 0.4
+      ability-cooldown: 8
+    SILVERFISH:
+      scale: 0.3
+    ENDERMITE:
+      scale: 0.3
+    RAVAGER:
+      scale: 1.5
+      ability-cooldown: 30
+    ENDERMAN:
+      scale: 1.5
+      ability-cooldown: 60
+    BLAZE:
+      fly-speed: 0.1
+      ability-cooldown: 30
+    ALLAY:
+      scale: 0.5
+      fly-speed: 0.25
+    VEX:
+      scale: 0.5
+      fly-speed: 0.25
+    BEE:
+      scale: 0.5
+      fly-speed: 0.25
+    PARROT:
+      scale: 0.5
+      fly-speed: 0.25
+    BAT:
+      scale: 0.5
+      fly-speed: 0.25
+    WARDEN:
+      scale: 1.5
+      ability-cooldown: 60
+    WITHER:
+      scale: 1.5
+      fly-speed: 0.1
+      ability-cooldown: 6
+    ELDER_GUARDIAN:
+      ability-cooldown: 60
+    GHAST:
+      fly-speed: 0.15
+      ability-cooldown: 5
+    VILLAGER:
+      ability-cooldown: 60
+bone_blade:
+  leap:
+    cooldown-seconds: 30
+    velocity: 1.8
+    damage: 14.0
+    speed-seconds: 3
+  cage:
+    cooldown-seconds: 60
+    speed: 1.5
+    damage: 5.0
+    stun-seconds: 3.5
+bloodlust:
+  tracker-range: 40.0
+  bleed:
+    cooldown-seconds: 15
+    damage: 1.0
+  trail:
+    duration-seconds: 10
+    cooldown-seconds: 60
+  hook:
+    cooldown-seconds: 30
+    damage: 25.0
+    speed: 2.5
+    pull: 5.0
+hyperion:
+  lance:
+    cooldown-seconds: 60
+    damage: 14.0
+    radius: 3.0
+  scorching:
+    cooldown-seconds: 30
+    armed-seconds: 10
+    damage: 10.0
+nightpiercer:
+  regen-night-only: true
+  bite:
+    cooldown-seconds: 60
+    damage: 12.0
+    range: 2.5
+    duration-seconds: 10
+  transform:
+    cooldown-seconds: 30
+    duration-seconds: 1.0
+    speed: 1.0
+    damage: 14.0
+crazy_slots:
+  transform-seconds: 180
+  include-bone-blade-rmb: false
+  only-arc-1-and-2: false
+  allow-season-2-weapons: false
+  cooldown-seconds: 60
+  enchants:
+    sharpness: 5
+    sweeping_edge: 3
+    fire_aspect: 2
+    looting: 3
+    quick_charge: 3
+    piercing: 4
+pale_cannon:
+  shoot:
+    aoe-damage: 25.0
+    aoe-radius: 4.0
+    cooldown-seconds: 5
+  shot:
+    speed: 1.5
+    lifetime-ticks: 150
+  roots:
+    cooldown-seconds: 45
+    damage: 5.0
+    vanish-seconds: 5
+shadow_blade:
+  leap:
+    cooldown-seconds: 30
+    duration-seconds: 1
+    max-distance: 14.0
+  dagger:
+    cooldown-seconds: 45
+    damage: 23.0
+    speed: 1.4
+windweaver:
+  leap:
+    cooldown-seconds: 15
+    velocity: 1.6
+    speed-seconds: 3
+  burst:
+    charge-seconds: 5.0
+    cooldown-min-seconds: 15
+    cooldown-max-seconds: 30
+    knockback: 3.6
+    upward: 1.2
+    radius: 25.0
+copper_helmet:
+  charge-seconds: 10
+  cooldown-seconds: 30
+  radius: 100
+copper_chestplate:
+  lightning-damage: 6.0
+  strike-radius: 2.0
+  ring:
+    radius: 5.0
+    strikes: 8
+copper_leggings:
+  min-fall-distance: 3.0
+  radius: 10.0
+  damage-per-block: 3.5
+  max:
+    damage: 0
+withered_bone_blade:
+  leap:
+    cooldown-seconds: 10
+    chain-window-seconds: 1.5
+    velocity: 1.4
+    speed-seconds: 3
+  ram:
+    radius: 1.5
+    knockback: 0.8
+  overflow:
+    seconds: 5
+    damage: 4
+  goo:
+    patch-seconds: 8
+pure_blade:
+  shade-soul:
+    cooldown-seconds: 45
+    charge-ticks: 30
+    flight-ticks: 20
+    speed: 1.35
+    hit-radius: 1.3
+    damage: 28.0
+    dust-chance: 0.12
+  cyclone-slash:
+    cooldown-seconds: 30
+    ticks: 30
+    damage: 12.0
+    hit-every-ticks: 10
+    speed-seconds: 3
+paladins_battle_axe:
+  earth:
+    cooldown-seconds: 45
+    range: 40.0
+    radius: 8
+    damage: 24.0
+    direct-damage: 33.0
+    direct-radius: 1.6
+    knockback: 0.85
+  stalwart:
+    cooldown-seconds: 45
+    duration-seconds: 5
+    damage-cap: 65.0
+    min-shockwave-damage: 23.0
+    release-radius: 12.0
+cutlass:
+  thousand-cuts:
+    cooldown-seconds: 45
+    duration-ticks: 30
+    slash-every-ticks: 2
+    reach: 3.0
+    hit-damage: 4.0
+  parry:
+    cooldown-seconds: 30
+    duration-seconds: 7
+    blocks: 3
+earth_gauntlet:
+  meteor-flame-ticks: 30
+  block-damage: true
+  meteor-strike:
+    cooldown-seconds: 35
+    window-seconds: 30
+    damage: 30.0
+    knockback: 3.5
+  mudslide:
+    cooldown-seconds: 40
+    range: 50.0
+    speed: 0.9
+    damage: 25.0
+    pull-speed: 1.5
+knightfall:
+  grappling-hook:
+    cooldown-seconds: 10
+    range: 30.0
+    entity-damage: 23.0
+  hammer-throw:
+    cooldown-seconds: 30
+    range: 45.0
+    damage: 33.0
+    flight-speed: 1.7
+    return-speed: 1.7
+    pull: 5.0
+    pull-ticks: 20
+  cloak:
+    duration-seconds: 3
+echo:
+  break-blocks: true
+  echo-shriek-cooldown-seconds: 60
+  sonic-blast:
+    cooldown-seconds: 40
+    speed: 2.0
+    range: 30
+    damage: 10.0
+eclipse_sword:
+  inferno:
+    cooldown-seconds: 40
+    delay-seconds: 3.0
+    radius: 8.0
+    damage: 30.0
+    fire-seconds: 3
+    knockback: 0.8
+  leap:
+    cooldown-min-seconds: 15
+    cooldown-max-seconds: 30
+    max-charge-seconds: 3.0
+    max-speed: 2.2
+    hit-damage: 25.0
+    land-damage-min: 23.0
+    land-damage-max: 33.0
+    land-radius-min: 3.5
+    land-radius-max: 6.5
+  stars:
+    cooldown-seconds: 40
+    range: 60.0
+    damage: 7.0
+  shadows:
+    cooldown-seconds: 30
+    duration-seconds: 4
+striker:
+  nuke:
+    cooldown-seconds: 120
+    star-speed: 2.0
+    radius: 40
+    inner-damage: 35.0
+    outer-damage: 23.0
+    inner-radius: 20
+    break-blocks: true
+  stab:
+    cooldown-seconds: 90
+    range: 100.0
+    fuse-ticks: 60
+    to-bedrock: true
+    damage: 35.0
+    direct-radius: 3.0
+    edge-damage: 23.0
+    radius: 7.0
+    block-damage: true
+    crater-radius: 5.0
+    crater-height: 64
+    crater-depth: 14
+    shake-radius: 20.0
+    shake-ticks: 16
+nuke_remote:
+  cooldown-seconds: 300
+  nuke-fuse-seconds: 30
+  range: 400.0
+  destroy-water: true
+  break-blocks: true
+  kill-radius: 82
+  crater:
+    radius: 82
+    depth: 84
+    clear-height: 40
+wither_symbiote:
+  symbiote-infection-cooldown-seconds: 40
+  symbiote-rampage-cooldown-seconds: 120
+  infecting-ticks: 80
+  detonation-window-ticks: 200
+  infection:
+    armed-ticks: 100
+    initial-damage: 28.6
+    detonation-damage: 12.0
+dragonrend:
+  hypersonic-slash:
+    cooldown-seconds: 40
+    range: 16
+    delay-ticks: 50
+    window-ticks: 200
+    damage: 24.8
+    hit-slow-ticks: 4
+    target-slow-ticks: 30
+  infinite-void:
+    cooldown-seconds: 60
+    radius: 6
+    tick-rate: 12.0
+    duration-seconds: 10
+tidebreaker:
+  passive-duration-ticks: 60
+  nautilus-radius: 18
+  rising-tide-cooldown-seconds: 50
+  wave-damage: 5.0
+  shockwave-damage: 7.0
+  launch-up-velocity: 1.55
+  landing-shockwave-radius: 10.0
+  stormcall:
+    cooldown-seconds: 40
+    range: 40.0
+    throw-speed: 1.25
+    damage: 9.43
+    radius: 6.0
+    player-knockback: false
+    cloud-duration-ticks: 200
+omen:
+  vault:
+    cooldown: 35
+    duration: 7
+    radius: 3
+    range: 24
+    impact-radius: 2.25
+    impact-damage: 4.0
+    scatter-radius: 9.0
+  conjuring:
+    cooldown: 50
+    duration: 10
+    level-radius: 16
+    base-range: 30
+    range-per-level: 5
+    speed: 1.8
+    shot-charge-ticks: 12
+    aoe-radius: 3.5
+    aoe-damage: 6.0
+    direct-damage: 6.0
+    pull-horizontal: 0.7
+    pull-vertical: 0.2
+ancient_blade:
+  deep-connection:
+    enabled: true
+  echolocation:
+    enabled: true
+    required-crouch-seconds: 3
+    cooldown-seconds: 3
+    radius: 24
+  shift:
+    enabled: true
+  tightened-grip:
+    enabled: true
+  presence:
+    enabled: true
+    cooldown-seconds: 45
+  cataclysm:
+    enabled: true
+    cooldown-seconds: 60
+    throw-speed: 1.15
+    damage: 40.0
+    damage-radius: 6.0
+    sculk-radius: 5
+    split-radius: 8.0
+    split-damage: 3.0
+    split-damage-radius: 1.6
